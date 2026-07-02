@@ -1,0 +1,6 @@
+print("My Daily Routine!")
+print("I wake up at 6:30 AM " )
+print("I eat breakfast at 9:00 AM ")
+print ("I eat lunch a 1:15 PM ")
+print (" I eat Dinner at 7:00 PM ")
+print ("I sleep at 10:00 PM ")
